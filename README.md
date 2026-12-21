@@ -47,8 +47,5 @@ Python، scikit-learn، XGBoost، SHAP، sentence-transformers، Chroma، Stream
 - tests/ : الاختبارات
 - docs/ : التقرير والعرض
 
-## الخطة
 
-حسب نشاط المهندس
-م/سيـــــــــــــــاف الشاوش
 #CYBER SECURITY
